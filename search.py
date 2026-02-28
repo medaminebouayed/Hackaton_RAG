@@ -7,7 +7,7 @@ DB = dict(
     host="localhost",
     database="recherche_semantique",
     user="postgres",
-    password="0000",
+    password=os.getenv("PGPASSWORD", ""),
     port="5433",
 )
 
